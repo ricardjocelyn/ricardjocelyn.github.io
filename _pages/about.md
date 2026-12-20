@@ -22,6 +22,12 @@ social: false  # includes social icons at the bottom of the page
 photos:
   - file: photo1.jpeg
     caption: "Knight-Hennessy Scholars graduation at Stanford, June 2026. Photo: Micaela Go / Knight-Hennessy Scholars"
+    photos:
+  - file: photo1.jpeg
+    alt: "Large group of Knight-Hennessy Scholars in red stoles cheering outdoors in front of a wood-clad building"
+    caption: "Knight-Hennessy Scholars graduation at Stanford, June 2026. Photo: Micaela Go / Knight-Hennessy Scholars"
+  - file: photo2.jpeg
+    caption: "Denning House, Stanford, CA. Photo: Micaela Go / Knight-Hennessy Scholars"
 ---
 
 I am currently a PhD candidate in Neurosciences at Stanford University. I am a National Science Foundation (NSF) [Graduate Research Fellow](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program), a National Academies of Sciences Engineering and Medicine [Ford Foundation Predoctoral Scholar](https://www.nationalacademies.org/our-work/ford-foundation-fellowships), an Institute of International Education (IIE) [Quad Fellow](https://www.quadfellowship.org/2025-quad-fellows), and a Stanford University [Knight-Hennessy Scholar](https://knight-hennessy.stanford.edu/scholars/2023-cohort)! 
