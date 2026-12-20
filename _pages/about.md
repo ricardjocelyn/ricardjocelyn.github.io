@@ -21,7 +21,6 @@ social: false  # includes social icons at the bottom of the page
 # Photos at the bottom of the homepage. To add one, copy a "- file" block (3 lines).
 photos:
   - file: photo1.jpg
-    alt: "Large group of Knight-Hennessy Scholars in red stoles cheering outdoors in front of a wood-clad building"
     caption: "Knight-Hennessy Scholars graduation at Stanford, June 2026. Photo: Micaela Go / Knight-Hennessy Scholars"
 ---
 
