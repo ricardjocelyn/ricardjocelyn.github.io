@@ -9,7 +9,6 @@ profile:
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   address: >
-    <p>290 Jane Stanford Way</p>
     <p>Stanford University, Neurosciences Building</p>
     <p>Stanford, CA 94305</p>
 
