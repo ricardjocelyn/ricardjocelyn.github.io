@@ -22,10 +22,6 @@ social: false  # includes social icons at the bottom of the page
 photos:
   - file: photo1.jpeg
     caption: "Knight-Hennessy Scholars graduation at Stanford, June 2026. Photo: Micaela Go / Knight-Hennessy Scholars"
-    photos:
-  - file: photo1.jpeg
-    alt: "Large group of Knight-Hennessy Scholars in red stoles cheering outdoors in front of a wood-clad building"
-    caption: "Knight-Hennessy Scholars graduation at Stanford, June 2026. Photo: Micaela Go / Knight-Hennessy Scholars"
   - file: photo2.jpeg
     caption: "Denning House, Stanford, CA. Photo: Micaela Go / Knight-Hennessy Scholars"
 ---
