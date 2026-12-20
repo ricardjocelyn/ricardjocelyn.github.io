@@ -9,7 +9,7 @@ nav_order: 1
 
 You can find my most updated list of publications on [Google Scholar](https://scholar.google.com/citations?user=9Pp2QRsAAAAJ&hl=en&oi=ao).
 
-<u>Preprints & Under Review:</u>
+<u>In Preparation & Under Review:</u>
 
 - Eugenia Giampetruzzi, Gracie J. Grimsrud, Jean R. Bahk, Chase Antonacci, Brooke L. Sevchik, Steven L. Meisler, **Jocelyn A. Ricard**, Louise G. Lima, Vanessa Garlepp, Todd Coleman, Ivanka Maric, Gary M. Shaw, Russell A. Poldrack, Ian H. Gotlib. "A cortical signature of hypertensive pregnancy in the infant brain." [[preprint]](https://doi.org/10.64898/2026.12.13.26370370)
 
@@ -22,8 +22,6 @@ You can find my most updated list of publications on [Google Scholar](https://sc
 - **Jocelyn A. Ricard**, Russell A. Poldrack, Keith Humphreys. "Retention and data exclusion challenges for representative longitudinal neuroimaging in the understanding of addiction." [[preprint]](https://www.biorxiv.org/content/10.1101/2025.09.04.674267v2.abstract)
 
 - Anita S. Jwa, **Jocelyn A. Ricard**, Nicole Martinez-Martin, Russell A. Poldrack. "Neuroimaging-based mind reading: a critical analysis."
-
-<u>In Preparation:</u>
 
 - Franchesca Castro-Ramirez, Taylor C. McGuire, Maha Al-Suwaidi, Jordyn R. Ricard, Kilando Q. Chambers, **Jocelyn A. Ricard**, Felipe Herrmann, C. Gaines, Matthew K. Nock. "Examining culturally-relevant experiences in self-harm for teens (eCREST): study protocol and methods for recruiting diverse youth."
 
